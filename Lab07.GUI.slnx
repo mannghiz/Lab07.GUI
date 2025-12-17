@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab07.BUS/Lab07.BUS.csproj" />
+  <Project Path="Lab07.DAL/Lab07.DAL.csproj" />
+  <Project Path="Lab07.GUI/Lab07.GUI.csproj" />
+</Solution>
